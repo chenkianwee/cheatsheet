@@ -585,6 +585,16 @@ extract a file
 - ffmpeg and youtube-dl: https://linuxconfig.org/how-to-rip-songs-from-youtube-videos
 - ytdlp: https://www.unixmen.com/yt-dlp-download-youtube-videos/
 
+combine mp4/mp3 into a single file.
+```
+ffmpeg -f concat -safe 0 -i files.txt -c copy output.webm
+```
+    files.txt needs to contain the files to be combined
+        ```
+        file ./Kooha-2025-09-04-17-43-30.webm
+        file ./Kooha-2025-09-04-17-48-17.webm
+        ```
+
 split mp3 into equal segments, -f indicates the the segment muxer to use, -segment_time 2 is each segment is 2 seconds long 
 ```
 ffmpeg -i input.mp3 -f segment -segment_time 2 output_%03d.mp3
