@@ -10,6 +10,10 @@ Envision your goal so that you never lose sight of it. An example from experienc
 5. When visualizing and presenting the data be clear how the data is proving the objective.
 6. When proving the objective be clear about how it contirbutes to the project.
 
+## Writing manuals
+- https://diataxis.fr/
+
+
 ## Notes about software startup in AEC
 Interesting software companies:
 - https://rapidlasso.de/
