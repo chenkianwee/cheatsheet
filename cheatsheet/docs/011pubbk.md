@@ -1,5 +1,5 @@
 # Jupyter-book
-[Getting Started Guide](https://jupyterbook.org/stable/) for more information please refer to the link.
+[Getting Started Guide](https://jupyterbook.org/stable/) - Refer to the link .
 
 ## Nice examples
 - Open source in Sustainability Development
