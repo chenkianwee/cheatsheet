@@ -1,6 +1,6 @@
 # Jupyter-book
 [Getting Started Guide](https://jupyterbook.org/stable/) - Refer to the link .
-
+[MyST Markdown Guide](https://mystmd.org/guide/)
 ## Nice examples
 - Open source in Sustainability Development
     - https://report.opensustain.tech/chapters/overview.html

@@ -567,6 +567,10 @@ based on these:
 - https://www.slingacademy.com/article/python-using-async-await-with-loops/
 - https://superfastpython.com/python-async-requests/
 
+## Coding with agents
+- https://realpython.com/python-project-for-agentic-coding/
+- https://realpython.com/ai-refactor-python/
+
 ## Resources
 - Computer Scientist website on alot of python resources and career advice (https://third-bit.com/)
 - Useful online books on python: https://greenteapress.com/wp/
